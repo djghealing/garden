@@ -616,6 +616,8 @@ a:hover { color: var(--violet); }
 .ritual-note { color: var(--muted); }
 .ritual-body .verse-text:first-child { margin-top: .25rem; }
 .ritual-body .practice-note { margin-top: 1.5rem; }
+.ritual-body .mantra-words { margin: 1.25rem 0 0; }
+.ritual-body .mantra-words:first-child { margin-top: .25rem; }
 .inline-note {
   font-family: var(--sans);
   font-style: italic;
